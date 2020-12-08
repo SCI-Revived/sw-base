@@ -144,7 +144,9 @@ function SWEP:Hit(traceHit, hitActivity, bIsSecondary)
         SuppressHostEvents(owner)
     end
 
-    util.ImpactTrace(traceHit, DMG_CLUB)
+    if SERVER or (CLIENT and IsFirstTimePredicted()) then
+        util.ImpactTrace(traceHit, DMG_CLUB)
+    end
 end
 
 function SWEP:AddViewKick()
