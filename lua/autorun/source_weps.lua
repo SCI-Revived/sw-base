@@ -46,7 +46,7 @@ function util.BulletImpact(tr, ply)
 		util.TraceLine({
 			start = tr.StartPos,
 			endpos = tr.HitPos,
-			mask = bit.bor(MASK_SHOT,CONTENTS_WATER,CONTENTS_SLIME),
+			mask = bit.bor(CONTENTS_WATER,CONTENTS_SLIME),
 			filter = ply,
 			collisiongroup = COLLISION_GROUP_NONE,
 			output = waterTrace,
@@ -60,6 +60,8 @@ function util.BulletImpact(tr, ply)
 
 			if bit.band(waterTrace.Contents, CONTENTS_SLIME) ~= 0 then
 				data:SetFlags(bit.bor(data:GetFlags(), FX_WATER_IN_SLIME))
+			else
+				data:SetFlags(bit.bnot(FX_WATER_IN_SLIME))
 			end
 
 			if SERVER and IsValid(ply) and ply:IsPlayer() then
