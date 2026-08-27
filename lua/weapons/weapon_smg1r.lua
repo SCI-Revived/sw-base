@@ -27,7 +27,7 @@ SWEP.Primary.Delay = .075
 SWEP.Primary.Damage = 4
 
 SWEP.Secondary.DefaultClip = 0
-SWEP.Secondary.ClipSize = -1
+SWEP.Secondary.ClipSize = 0
 SWEP.Secondary.Ammo = "SMG1_Grenade"
 SWEP.Secondary.Automatic = true
 
@@ -39,6 +39,8 @@ function SWEP:Initialize()
     BaseClass.Initialize(self)
     self.Primary.Damage = sk_plr_dmg_smg1:GetInt()
 end
+
+
 
 function SWEP:SecondaryAttack()
 	if not self:CanSecondaryAttack() then return end
