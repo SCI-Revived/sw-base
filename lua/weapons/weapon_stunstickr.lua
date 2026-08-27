@@ -1,6 +1,6 @@
 SWEP.PrintName = "#HL2_Stunbaton"
 SWEP.Base = "weapon_hl2basebludgeon"
-SWEP.Category = "#spawnmenu.category.weapons"
+SWEP.Category = "Half-Life 2"
 
 DEFINE_BASECLASS("weapon_hl2basebludgeon")
 

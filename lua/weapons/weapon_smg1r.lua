@@ -1,6 +1,6 @@
 SWEP.PrintName = "#HL2_SMG1"
 SWEP.Base = "weapon_hl2basemg"
-SWEP.Category = "#spawnmenu.category.weapons"
+SWEP.Category = "Half-Life 2"
 
 DEFINE_BASECLASS("weapon_hl2basemg")
 
