@@ -1,6 +1,6 @@
 SWEP.PrintName = "#HL2_Crowbar"
 SWEP.Base = "weapon_hl2basebludgeon"
-SWEP.Category = "Half-Life 2 Remake"
+SWEP.Category = "#spawnmenu.category.weapons"
 
 DEFINE_BASECLASS("weapon_hl2basebludgeon")
 
