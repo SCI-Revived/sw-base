@@ -4,7 +4,7 @@ SWEP.Category = "Half-Life 2"
 
 DEFINE_BASECLASS("weapon_hl2base")
 
-SWEP.Spawnable = true
+SWEP.Spawnable = false
 SWEP.FiresUnderWater = true
 
 SWEP.HoldType = "pistol"

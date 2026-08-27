@@ -4,7 +4,7 @@ SWEP.Category = "Half-Life 2"
 
 DEFINE_BASECLASS("weapon_hl2basebludgeon")
 
-SWEP.Spawnable = true
+SWEP.Spawnable = false
 
 SWEP.CharLogo = "n"
 SWEP.Slot = 0

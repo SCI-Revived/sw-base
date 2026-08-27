@@ -4,7 +4,7 @@ SWEP.Category = "Half-Life 2"
 
 DEFINE_BASECLASS("weapon_hl2basemg")
 
-SWEP.Spawnable = true
+SWEP.Spawnable = false
 
 SWEP.ViewModel = "models/weapons/c_smg1.mdl"
 SWEP.WorldModel = "models/weapons/w_smg1.mdl"
