@@ -22,7 +22,7 @@ SWEP.Primary.Automatic = true
 SWEP.Primary.Delay = .75
 SWEP.Primary.Damage = 40
 
-SWEP.Cone = Vector(0,0,0)
+SWEP.Cone = Vector(0.01,0.01,0)
 
 SWEP.IconOverride = "entities/weapon_357.png"
 
