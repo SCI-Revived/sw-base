@@ -17,7 +17,7 @@ SWEP.SPECIAL1 = "Weapon_Alyx_Gun.Special1"
 SWEP.SPECIAL2 = "Weapon_Alyx_Gun.Special2"
 
 SWEP.CharLogo = "%"
-SWEP.Cone = Vector(.02,.02,0)
+SWEP.Cone = Vector(0.043620, 0.043620, 0)
 
 SWEP.HoldType = "pistol"
 SWEP.Slot = 1
